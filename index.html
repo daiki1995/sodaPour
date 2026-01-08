@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soda Pour Challenge</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+        <div id="ui-layer">
+            <div id="start-screen" class="panel active">
+                <img src="splash.png" alt="Soda Pour" class="splash-image">
+                <h1>Soda Pour</h1>
+                <div class="rules-container">
+                    <p>🍺 <strong>ルール / RULES</strong></p>
+                    <ul>
+                        <li>制限時間内に液体を <strong>85%</strong> まで注ごう！</li>
+                        <li>泡が溢れたら即ゲームオーバー！</li>
+                        <li>クリック長押しでボトルを傾ける</li>
+                    </ul>
+                </div>
+                <button id="start-btn">Start</button>
+            </div>
+            <div id="game-over-screen" class="panel hidden">
+                <h2 id="result-title">Game Over</h2>
+                <p id="result-score">Score: 0</p>
+                <button id="restart-btn">Try Again</button>
+            </div>
+            <div id="hud" class="hidden">
+                <div class="score-display">Score: <span id="score-val">0</span></div>
+                <div class="timer-display">Time: <span id="timer-val">15.00</span></div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
